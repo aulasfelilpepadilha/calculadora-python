@@ -1,5 +1,5 @@
-# Dois valores de entrada: numero A, numero B
-# Operações basicas = soma, subtração, multiplicação, divisão
+
+# essa é uma mudança de codigo com o git inicializado
 
 continuar = True
 
